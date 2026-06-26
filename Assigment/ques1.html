@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger King</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color:lightgoldenrodyellow;
+            margin: 0;
+            padding: 20px;
+        }
+
+        
+      h1,h2 {
+            text-align: center;
+            color:lightskyblue;
+        }
+
+        .logo {
+            display: block;
+            margin: auto;
+            border: 3px solid brown;
+            border-radius: 10px;
+        }
+
+        .section {
+            background-color:beige;
+            border: 2px solid brown;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        p {
+            font-size: 18px;
+            color:black;
+            text-align: center;
+        }
+
+        
+        ol,ul{
+            font-size: 17px;
+            color:black;
+        }
+
+        table {
+            width: 100%;
+            text-align: center;
+        }
+
+        
+        
+      table,th,td {
+            border: 2px solid brown;
+            padding: 10px;
+        }
+
+        th {
+            background-color: #c0610f;
+            color: white;
+        }
+
+        form {
+            width: 50%;
+            margin: auto;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+    
+       input,textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: brown;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: brown;
+        }
+
+        .logo-container {
+            text-align: center;
+            padding: 20px;
+            border: 3px solid brown;
+            border-radius: 10px;
+            background-color:blanchedalmond;
+        }
+
+        .logo-container h1 {
+            color: brown;
+            font-family: 'Times New Roman';
+            margin-top: 10px;
+        }
+
+        .logo-container p {
+            color:black;
+            font-style: italic
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Burger King</h1>
+
+    <div class="logo-container">
+        <img src="https://cdn-icons-png.flaticon.com/512/5787/5787016.png" alt="Tasty Bites Logo" width="150">
+
+        <p>Delicious Food, Happy Mood</p>
+    </div>
+
+    <div class="section">
+        <h2>About Our Restaurant</h2>
+        <p>
+            Welcome to Tasty Bites Restaurant! We serve delicious and fresh food
+            prepared with high-quality ingredients. Our restaurant offers a warm
+            atmosphere, excellent customer service, and a variety of dishes for
+            every taste.
+        </p>
+    </div>
+
+
+    <div class="section">
+        <h2>Our Menu</h2>
+
+        <h3>Starters</h3>
+        <ul>
+            <li>Veg Spring Rolls</li>
+            <li>Tomato Soup</li>
+            <li>Paneer Tikka</li>
+            <li>French Fries</li>
+        </ul>
+
+        <h3>Main Course </h3>
+        <ol>
+            <li>Pizza</li>
+            <li>Pasta</li>
+            <li>Noodles</li>
+            <li>Burger</li>
+        </ol>
+    </div>
+
+
+    <div class="section">
+        <h2>Opening Hours</h2>
+
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Opening Time</th>
+                <th>Closing Time</th>
+            </tr>
+            <tr>
+                <td>Monday - Friday</td>
+                <td>10:00 AM</td>
+                <td>10:00 PM</td>
+            </tr>
+            <tr>
+                <td>Saturday</td>
+                <td>09:00 AM</td>
+                <td>11:00 PM</td>
+            </tr>
+            <tr>
+                <td>Sunday</td>
+                <td>09:00 AM</td>
+                <td>09:00 PM</td>
+            </tr>
+        </table>
+    </div>
+
+
+    <div class="section">
+        <h2>Table Reservation</h2>
+
+        <form>
+            <label>Customer Name:</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Phone Number:</label>
+            <input type="tel" placeholder="Enter your phone number">
+
+            <label>Reservation Date:</label>
+            <input type="date">
+
+            <label>Number of Guests:</label>
+            <input type="number" min="1" max="20">
+
+            <label>Special Request:</label>
+            <textarea rows="4" placeholder="Enter your request"></textarea>
+
+            <input type="submit" value="Reserve Table">
+        </form>
+    </div>
+
+</body>
+
+</html>

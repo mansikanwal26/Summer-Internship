@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation loading</title>
+</head>
+<style>
+    body{
+        background-color: azure;
+        height:100vh;
+        align-items: center;
+        justify-content: center;
+        display: flex;
+    }
+    .loading{
+        height:100px;
+        width:100px ;
+        border:10px solid lightblue;
+        border-radius:50% ;
+        border-top:10px solid blue ;
+        animation:loading 1.5s linear infinite;
+        align-items: center;
+        justify-content: center;
+        display: flex;
+    }
+  @keyframes loading{
+    from{
+        transform:rotate(0deg) ;
+    }
+    to{
+        transform: rotate(360deg);
+    }
+        
+    }
+    .loading2{
+        height:50px;
+        width:50px ;
+        border:10px solid lightblue;
+        border-radius:50% ;
+        border-top:10px solid blue ;
+        animation:loading2 1s linear infinite;
+    }
+    @keyframes loading2{
+    from{
+        transform:rotate(360deg) ;
+    }
+    to{
+        transform: rotate(0deg);
+    }
+        
+    }
+</style>
+<body>
+    <div class="loading">
+    <div class="loading2"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,130 @@
+.navbar {
+    display: flex;
+    border: 2px solid black;
+    gap: 45px;
+    }
+.navbar a {
+    text-decoration: none;
+    color: black;
+    margin: 20px;
+}
+
+.text{
+    position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgb(0, 0, 0);
+  font-size: 34px;
+  font-weight: bold;
+}
+
+button{
+    margin-top: 15px;
+    background-color: black;
+    height: 30px;
+}
+.navbar-btn {
+    background-color:black;
+    color:white;
+    border: none;
+    padding: 12px 30px;
+    margin-top:20px;
+    cursor: pointer;
+}
+.tagline{
+    text-align:center;
+    margin-bottom: 50px;
+}
+.tagline img{
+    width:100%;
+    height:600px;
+}
+.shop-btn{
+    background:black;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    margin-top:20px;
+    cursor:pointer;
+}
+.featured{
+    text-align: center;
+    padding: 40px;
+    border:1px solid black
+}
+.products{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.product{
+    width: 350px;
+    text-align: left;
+}
+.product img{
+    width: 100%;
+    height: 200px;
+    border: 1px solid gray;
+}
+.product p{
+    font-size: 16px;
+}
+.newsletter{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    border-top: 1px solid whitesmoke;
+    border-bottom: 1px solid lightgrey;
+    margin: 20px;
+}
+.news-text p{
+    width: 400px;
+    color: gray;
+    font-size: 14px;
+}
+.news-form input{
+    padding: 10px;
+    width: 220px;
+    border: 1px solid lightgray;
+}
+.news-form button{
+    padding: 10px 20px;
+    background:white ;
+    border: none;
+    cursor: pointer;
+}
+.about{
+    border:1px solid white;
+    padding:20px;
+    margin:20px;
+    text-align:center;
+}
+.footer {
+    background-color: whitesmoke;
+    padding: 20px;
+    display: flex;
+}
+.box {
+    display: inline-block;
+    width: 200px;
+    vertical-align: top;
+    margin-right: 20px;
+}
+.images{
+    display: flex;
+    gap: 100px;
+    margin-left: 45px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+.other img{
+    display: inline-block;
+    width: 29%;
+    margin: 30px;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    vertical-align: top;
+}

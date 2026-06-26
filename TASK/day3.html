@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Online Examination Registration System</title>
+    <link rel="stylesheet" href="day3.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Online Examination Registration Portal</h1>
+        <p>Register for your semester examinations easily and securely.</p>
+    </header>
+
+    <div class="container">
+        <section class="card">
+            <h2>Instructions:</h2>
+            <ol>
+                <li>Fill all mandatory fields carefully.</li>
+                <li>Upload a recent passport-size photograph.</li>
+                <li>Verify subject selection before submission.</li>
+                <li>Keep your roll number ready.</li>
+                <li>Submit the form before the registration deadline.</li>
+            </ol>
+        </section>
+
+        <section class="card">
+            <h2>Eligibility Criteria:</h2>
+            <ul>
+                <li>Student must be currently enrolled.</li>
+                <li>Minimum 75% attendance is required.</li>
+                <li>No pending registration dues.</li>
+                <li>Must have completed previous semester formalities.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Examination Schedule:</h2>
+
+            <table border="2" cellspacing="10" cellpadding="2" align="center">
+                <tr>
+                    <th>Date</th>
+                    <th>Subject</th>
+                    <th>Time</th>
+                </tr>
+
+                <tr>
+                    <td>10 July 2026</td>
+                    <td>Data Structures</td>
+                    <td>9:00 AM - 12:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>12 July 2026</td>
+                    <td>DBMS</td>
+                    <td>9:00 AM - 12:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>14 July 2026</td>
+                    <td>Operating Systems</td>
+                    <td>9:00 AM - 12:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>16 July 2026</td>
+                    <td>Computer Networks</td>
+                    <td>9:00 AM - 12:00 PM</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>Examination Registration Form:</h2>
+
+            <form>
+
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <label>Roll Number</label>
+                <input type="text" placeholder="Enter Roll Number" required>
+
+                <label>Branch</label>
+                <select required>
+                    <option>Select Branch</option>
+                    <option>Computer Science</option>
+                    <option>Information Technology</option>
+                    <option>Electronics</option>
+                    <option>Mechanical</option>
+                    <option>Civil</option>
+                </select>
+
+                <label>Semester</label>
+                <select required>
+                    <option>Select Semester</option>
+                    <option>1st</option>
+                    <option>2nd</option>
+                    <option>3rd</option>
+                    <option>4th</option>
+                    <option>5th</option>
+                    <option>6th</option>
+                    <option>7th</option>
+                    <option>8th</option>
+                </select>
+                 <br/>
+                <label>Subject Selection:</label>
+                <br/>
+                
+                <div class="subjects">
+                    <input type="checkbox"> Data Structures <br>
+                    <input type="checkbox"> DBMS <br>
+                    <input type="checkbox"> Operating Systems <br>
+                    <input type="checkbox"> Computer Networks
+                </div>
+                <br/>
+                <label>Upload Photo:</label>
+                <input type="file">
+
+                <button type="submit">Register Now</button>
+
+            </form>
+        </section>
+
+    </div>
+
+</body>
+
+</html>
